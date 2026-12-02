@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm FTS4
 
 > Charter này lớn dần qua 13 ngày. Ngày 3 chỉ bắt buộc mục "Glossary & catalog". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -13,8 +13,8 @@ Chép bảng RACI nhóm làm ở Ngày 2 vào đây ở Ngày 12.
 ## Glossary & catalog
 
 - Ai sở hữu chương trình catalog (chức danh): Giám đốc Dữ liệu (CDO). Steward dữ liệu giữ file catalog và glossary hằng ngày; Data Engineering chỉ là custodian của bảng, không đứng tên owner.
-- Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): …
-- Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): …
+- Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): 11/11 dòng (100%) đủ cả ba, đo ngày 2026-12-02 (owner 11/11, mô tả đã duyệt 11/11, dữ liệu cá nhân 11/11).
+- Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): đến hết 2027-03-02 (90 ngày kể từ 2026-12-02), giữ độ phủ “đủ cả ba” ở 100% trên mọi bộ dữ liệu có trong catalog, kể cả bộ dữ liệu mới thêm vào trong thời gian đó. Chỉ số chất lượng đi kèm: cộng dồn 3 lần kiểm mẫu hằng tháng (15 dòng), không quá 1 dòng bị bác (owner không xác nhận, hoặc cột dữ liệu cá nhân sai so với cột thực tế), tức tỷ lệ bị bác không quá 10%.
 - Quy tắc mô tả do AI viết: mở đầu bằng `[AI, chưa duyệt]`; chỉ được tính là đã có mô tả sau khi steward của bộ dữ liệu đọc, sửa và ký duyệt.
 - Luồng duyệt thuật ngữ (ai đề xuất, ai duyệt, trạng thái nào): steward đề xuất (Nháp) → trưởng khối dùng nhiều nhất góp ý (Chờ duyệt) → Giám đốc Dữ liệu (CDO) ký nếu thuật ngữ dùng cho nhiều khối hoặc vào báo cáo cho cơ quan quản lý (Đã duyệt); đổi định nghĩa thì tăng phiên bản và ghi chú số liệu đã công bố theo bản cũ.
 - Nhịp rà lại catalog và glossary: mỗi tháng một lần, và ngay khi một định nghĩa hoặc cấu trúc bảng đổi.
