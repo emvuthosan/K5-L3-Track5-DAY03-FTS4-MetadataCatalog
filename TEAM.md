@@ -45,7 +45,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @emvuthosan
 
-- **Phần tôi đã đóng góp:**
-- **Điều tôi học được:**
+- **Phần tôi đã đóng góp:** Chạy `scripts/tao_du_lieu.py`, `scripts/chay_pipeline.py` và `scripts/lineage.py --tac-dong thanh_toan`; trả lời 4 câu hỏi kỹ thuật trong `ngay-03/lab-catalog.md` (kênh giảm ~18%, bảng bị ảnh hưởng khi `thanh_toan` đổi, ba định nghĩa "chuyến hoàn thành"). Truy ra lỗi dữ liệu: 67 dòng trong `thanh_toan.csv` ghi `don_vi = nghin_VND` thay vì `VND`, toàn bộ thuộc kênh `doi_tac` trong tuần 23–29/11, khiến `doanh_thu_theo_kenh` cộng thiếu tiền và tạo mức giảm giả 18,9%; nếu quy đổi đúng đơn vị thì kênh này thực ra tăng 2,3%. Vẽ sơ đồ lineage tay và bảng các bước biến đổi, đối chiếu với lineage tự động trong `capstone/catalog/lineage-doanh-thu-theo-kenh.md`.
+- **Điều tôi học được:** Một con số "giảm" trên dashboard có thể chỉ là lỗi quy đổi đơn vị ở một bước pipeline, không phải dao động thật của nghiệp vụ — phải lần theo lineage đến tận cột dữ liệu gốc (`don_vi`) mới tách được lỗi dữ liệu khỏi tín hiệu thật, thay vì tin ngay vào con số tổng hợp cuối cùng.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
