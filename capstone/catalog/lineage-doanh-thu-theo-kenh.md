@@ -42,4 +42,5 @@ Người phải được báo trước: Trưởng Marketing (dùng `phan_bo_ngan
 > Sau khi chạy `python3 scripts/lineage.py --ghi`, ghi ít nhất một điểm khác giữa sơ đồ vẽ tay ở trên
 > và `lineage-tu-dong.md`, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai).
 
--
+- `lineage.py --ghi` chỉ đọc 5 file SQL trong `du-lieu/sql/`, nên không thấy cạnh `su_kien_ung_dung --> chuyen_di`: bước này nằm ở script `scripts/tao_du_lieu.py`/tầng ứng dụng, không phải một phép biến đổi SQL, nên công cụ không quét ra. Nhóm vẽ thêm cạnh này vì nó vẫn là một bước thật trên đường đi của doanh thu.
+- Công cụ cũng không thấy được lỗi đơn vị `don_vi = nghin_VND` ở bước `doanh_thu_theo_kenh`, vì nó chỉ đọc cấu trúc câu lệnh SQL (`SUM(t.so_tien)`) chứ không chạy dữ liệu thật để phát hiện giá trị sai; lỗi này chỉ lộ ra khi chạy pipeline và kiểm tra dữ liệu ở `du-lieu/raw/thanh_toan.csv`.
