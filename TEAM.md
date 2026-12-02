@@ -9,7 +9,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | @VuCaCa |Bùi Ngọc Vũ |2A202603463 | Nghiệp vụ | Role A: Viết thuật ngữ nghiệp vụ (`capstone/thuat-ngu.md`) và quy tắc Glossary trong charter (`capstone/van-hanh/charter-v0.md`) |
+| 1 | @bngcVu |Bùi Ngọc Vũ |2A202603463 | Nghiệp vụ | Role A: Viết thuật ngữ nghiệp vụ (`capstone/thuat-ngu.md`) và quy tắc Glossary trong charter (`capstone/van-hanh/charter-v0.md`) |
 | 2 | @LETHESHIYING | LÊ THẾ ANH | 2A202603983 | Nghiệp vụ | Role B: Điền catalog dữ liệu (`capstone/catalog/README.md`) và hợp đồng dữ liệu chuyến đi (`capstone/catalog/hop-dong-chuyen-di.md`) |
 | 3 | @emvuthosan | Đào Trường Vũ | 2A202603721 | Kỹ thuật | Role C: Chạy pipeline, truy vết lỗi đơn vị dữ liệu, trả lời 4 câu hỏi kỹ thuật và vẽ lineage doanh thu theo kênh (`capstone/catalog/lineage-doanh-thu-theo-kenh.md`) |
 | 4 | @kienHD03 |Hoàng Đăng Kiên | 2A202603636| Quan sát viên & tích hợp | Role D: Sinh lineage tự động (`capstone/catalog/lineage-tu-dong.md`), điều phối phân công & `TEAM.md`, chấm chéo 5 tiêu chí theo RUBRIC, rà soát hồ sơ Ngày 4 và kiểm tra `labkit` / `labkit --ngay-4` |
@@ -33,7 +33,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp:** Chạy `scripts/lineage.py --ghi` để sinh và đối chiếu lineage tự động với catalog 11 dòng; điều phối phân công nhóm cho cả Lab 3 và mốc trước buổi Ngày 4; rà soát chéo toàn bộ bài làm của mảng Nghiệp vụ và Kỹ thuật theo 5 tiêu chí trong `RUBRIC.md` và các handout (phát hiện sớm các mục thiếu trong lineage vẽ tay và bổ sung đủ danh mục bằng chứng mức 4 cho bảng trưởng thành), điền phiếu chấm quan sát viên trong `ngay-03/lab-catalog.md`, tổng hợp `TEAM.md` và chạy kiểm tra hình thức cả hai mốc (`python -m labkit`, `python -m labkit --ngay-4`).
 - **Điều tôi học được:** Công cụ kiểm tra tự động (`lineage.py` và `labkit`) chỉ bắt được các cạnh nằm trong SQL và lỗi hình thức — nó không tự thấy các bước biến đổi ngoài SQL, không phát hiện được dữ liệu sai đơn vị hay đánh giá hộ tính hợp lý nghiệp vụ của owner, quy tắc survivorship trong golden record và ngưỡng hợp đồng. Muốn tin cậy được một con số quản trị, phải kết hợp cả kiểm tra tự động lẫn quy trình rà soát chéo theo tiêu chí nghiệp vụ và bằng chứng truy vết được.
 
-### @VuCaCa
+### @bngcVu
 
 - **Phần tôi đã đóng góp:** Viết 12 thuật ngữ trong `capstone/thuat-ngu.md`, mỗi thuật ngữ có sự kiện, khoảng thời gian, hệ thống nguồn, steward và người duyệt, đối chiếu với dữ liệu thật (ba truy vấn cho đúng 5.083, 4.894 và 5.247). Điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`: chức danh sở hữu chương trình catalog, baseline độ phủ 11/11 đo ngày 2026-12-02, mục tiêu 90 ngày, luồng duyệt thuật ngữ và cách chặn việc làm đẹp chỉ số.
 - **Điều tôi học được:** Cùng một cụm "chuyến hoàn thành" mà ba khối đếm ra ba con số khác nhau vì mỗi khối chọn một sự kiện và một mốc thời gian khác nhau, nên phải tách thành ba thuật ngữ và để một chức danh duyệt. Khi đối chiếu với dữ liệu, tôi thấy 67 dòng thanh toán ghi `nghin_VND` làm kênh đối tác hiện giảm 18,9% trong tuần 23/11, trong khi quy đổi đúng là tăng 2,3%. Một định nghĩa thiếu đơn vị gây hậu quả thật. Một chỉ số như độ phủ catalog cũng có thể bị làm đẹp, nên cần kiểm mẫu độc lập.

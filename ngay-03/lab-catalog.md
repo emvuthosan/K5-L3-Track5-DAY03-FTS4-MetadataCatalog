@@ -9,7 +9,7 @@
 
 | Mảng | Người làm |
 | --- | --- |
-| Nghiệp vụ: thuật ngữ, catalog, golden record | @VuCaCa (Role A: thuật ngữ, charter), @LETHESHIYING (Role B: catalog, hợp đồng dữ liệu) |
+| Nghiệp vụ: thuật ngữ, catalog, golden record | @bngcVu (Role A: thuật ngữ, charter), @LETHESHIYING (Role B: catalog, hợp đồng dữ liệu) |
 | Kỹ thuật: chạy pipeline, lineage tự động, tìm lỗi | @emvuthosan (Role C: pipeline, tìm lỗi, lineage vẽ tay), @kienHD03 (Role D: lineage tự động, quan sát viên & tích hợp) |
 
 ## Câu hỏi kỹ thuật
