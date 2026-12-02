@@ -12,7 +12,7 @@
 | 1 | @VuCaCa | | | Nghiệp vụ | Role A: Viết thuật ngữ nghiệp vụ (`capstone/thuat-ngu.md`) và quy tắc Glossary trong charter (`capstone/van-hanh/charter-v0.md`) |
 | 2 | @LETHESHIYING | LÊ THẾ ANH | 2A202603983 | Nghiệp vụ | Role B: Điền catalog dữ liệu (`capstone/catalog/README.md`) và hợp đồng dữ liệu chuyến đi (`capstone/catalog/hop-dong-chuyen-di.md`) |
 | 3 | @emvuthosan | Đào Trường Vũ | 2A202603721 | Kỹ thuật | Role C: Chạy pipeline, truy vết lỗi đơn vị dữ liệu, trả lời 4 câu hỏi kỹ thuật và vẽ lineage doanh thu theo kênh (`capstone/catalog/lineage-doanh-thu-theo-kenh.md`) |
-| 4 | @kienHD03 | | | Quan sát viên & tích hợp | Role D: Sinh lineage tự động (`capstone/catalog/lineage-tu-dong.md`), điền phân công & `TEAM.md`, chấm chéo 5 tiêu chí theo RUBRIC, kiểm tra `labkit` và tích hợp nộp bài |
+| 4 | @kienHD03 | | | Quan sát viên & tích hợp | Role D: Sinh lineage tự động (`capstone/catalog/lineage-tu-dong.md`), điều phối phân công & `TEAM.md`, chấm chéo 5 tiêu chí theo RUBRIC, rà soát hồ sơ Ngày 4 và kiểm tra `labkit` / `labkit --ngay-4` |
 
 ## Vai trong ba ca
 
@@ -30,8 +30,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @kienHD03
 
-- **Phần tôi đã đóng góp:** Chạy `scripts/lineage.py --ghi` để sinh và đối chiếu lineage tự động với catalog; rà soát chéo bài của các mảng Nghiệp vụ và Kỹ thuật theo 5 tiêu chí trong `RUBRIC.md` (phát hiện sớm các mục thiếu trong lineage để nhóm bổ sung kịp thời), điền bảng phân công, phiếu chấm quan sát viên, `TEAM.md` và chạy `python -m labkit` tích hợp bản nộp.
-- **Điều tôi học được:** Công cụ kiểm tra tự động (`lineage.py` và `labkit`) chỉ bắt được cấu trúc SQL và lỗi hình thức — nó không tự thấy các bước biến đổi ngoài SQL hay biết một chức danh owner/định nghĩa có thực sự hợp lý về mặt nghiệp vụ không, nên cần kết hợp cả kiểm tra tự động lẫn rà soát nghiệp vụ theo rubric và hợp đồng dữ liệu có ngưỡng đo đếm được.
+- **Phần tôi đã đóng góp:** Chạy `scripts/lineage.py --ghi` để sinh và đối chiếu lineage tự động với catalog 11 dòng; điều phối phân công nhóm cho cả Lab 3 và mốc trước buổi Ngày 4; rà soát chéo toàn bộ bài làm của mảng Nghiệp vụ và Kỹ thuật theo 5 tiêu chí trong `RUBRIC.md` và các handout (phát hiện sớm các mục thiếu trong lineage vẽ tay và bổ sung đủ danh mục bằng chứng mức 4 cho bảng trưởng thành), điền phiếu chấm quan sát viên trong `ngay-03/lab-catalog.md`, tổng hợp `TEAM.md` và chạy kiểm tra hình thức cả hai mốc (`python -m labkit`, `python -m labkit --ngay-4`).
+- **Điều tôi học được:** Công cụ kiểm tra tự động (`lineage.py` và `labkit`) chỉ bắt được các cạnh nằm trong SQL và lỗi hình thức — nó không tự thấy các bước biến đổi ngoài SQL, không phát hiện được dữ liệu sai đơn vị hay đánh giá hộ tính hợp lý nghiệp vụ của owner, quy tắc survivorship trong golden record và ngưỡng hợp đồng. Muốn tin cậy được một con số quản trị, phải kết hợp cả kiểm tra tự động lẫn quy trình rà soát chéo theo tiêu chí nghiệp vụ và bằng chứng truy vết được.
 
 ### @VuCaCa
 

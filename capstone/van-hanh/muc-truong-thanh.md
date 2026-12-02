@@ -7,7 +7,7 @@
 | Vai trò | 3 | `TEAM.md` | Gắn vai trò (owner/steward/custodian) vào quy trình duyệt dữ liệu thật ngoài lab, không chỉ phân công trong nhóm. |
 | Cơ quan và quyết định | 3 | `capstone/catalog/hop-dong-chuyen-di.md` | Mở rộng cơ chế người duyệt thay đổi hợp đồng cho mọi bảng trong catalog, không chỉ `chuyen_di`. |
 | Chính sách và tiêu chuẩn | 2 | `capstone/van-hanh/charter-v0.md` | Biến charter v0 từ bản nháp nhóm thành chính sách chính thức có người ký duyệt. |
-| Metadata và glossary | 4 | `capstone/catalog/README.md`, `capstone/thuat-ngu.md`, `capstone/catalog/golden-record-tai-xe.md` | Tự động hoá kiểm tra độ phủ catalog (owner/mô tả/dữ liệu cá nhân) mỗi khi có bảng mới, để không cần rà tay như hiện tại. |
+| Metadata và glossary | 4 | `capstone/catalog/README.md`, `capstone/thuat-ngu.md`, `capstone/catalog/lineage-doanh-thu-theo-kenh.md`, `capstone/catalog/lineage-tu-dong.md`, `capstone/catalog/golden-record-tai-xe.md`, `capstone/catalog/hop-dong-chuyen-di.md`, `capstone/van-hanh/charter-v0.md` | Tự động hoá kiểm tra độ phủ catalog (owner/mô tả/dữ liệu cá nhân) mỗi khi có bảng mới, để không cần rà tay như hiện tại. |
 | Chất lượng dữ liệu | 3 | `capstone/catalog/hop-dong-chuyen-di.md` | Tự động cảnh báo khi vi phạm ngưỡng chất lượng, thay vì phát hiện thủ công như lỗi đơn vị `nghin_VND` trong `thanh_toan`. |
 | Bảo vệ dữ liệu cá nhân | 2 | `capstone/catalog/README.md` | Có DPO rà soát định kỳ và áp dụng mã hoá/ẩn với các trường dữ liệu cá nhân, thay vì chỉ gắn nhãn Có/Không. |
 
