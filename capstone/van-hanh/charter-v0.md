@@ -12,13 +12,13 @@ Chép bảng RACI nhóm làm ở Ngày 2 vào đây ở Ngày 12.
 
 ## Glossary & catalog
 
-- Ai sở hữu chương trình catalog (chức danh): …
+- Ai sở hữu chương trình catalog (chức danh): Giám đốc Dữ liệu (CDO). Steward dữ liệu giữ file catalog và glossary hằng ngày; Data Engineering chỉ là custodian của bảng, không đứng tên owner.
 - Baseline độ phủ "đủ cả ba" (owner, mô tả đã duyệt, dữ liệu cá nhân) trên các dòng catalog, ngày đo (lấy từ `python3 -m labkit`): …
 - Mục tiêu sau 90 ngày (số, hạn và một chỉ số chất lượng đi kèm): …
 - Quy tắc mô tả do AI viết: mở đầu bằng `[AI, chưa duyệt]`; chỉ được tính là đã có mô tả sau khi steward của bộ dữ liệu đọc, sửa và ký duyệt.
 - Luồng duyệt thuật ngữ (ai đề xuất, ai duyệt, trạng thái nào): steward đề xuất (Nháp) → trưởng khối dùng nhiều nhất góp ý (Chờ duyệt) → Giám đốc Dữ liệu (CDO) ký nếu thuật ngữ dùng cho nhiều khối hoặc vào báo cáo cho cơ quan quản lý (Đã duyệt); đổi định nghĩa thì tăng phiên bản và ghi chú số liệu đã công bố theo bản cũ.
 - Nhịp rà lại catalog và glossary: mỗi tháng một lần, và ngay khi một định nghĩa hoặc cấu trúc bảng đổi.
-- Chỉ số này có thể bị "làm đẹp" thế nào, và nhóm chặn bằng cách nào: …
+- Chỉ số này có thể bị "làm đẹp" thế nào, và nhóm chặn bằng cách nào: chỉ số "đủ cả ba" có thể được đẩy lên bằng cách (1) ghi owner là chức danh cho có, không ai thật sự nhận trách nhiệm; (2) bỏ nhãn `[AI, chưa duyệt]` mà chưa có steward đọc; (3) ghi “Không” cho cột dữ liệu cá nhân mà không kiểm cột thật. Cách chặn: `python3 -m labkit` không tính dòng còn nhãn `[AI, chưa duyệt]` hay owner là Data Engineering/IT; mỗi tháng người ngoài nhóm steward lấy ngẫu nhiên 5 dòng, đối chiếu owner có xác nhận bằng văn bản và cột dữ liệu cá nhân với cột thực tế của bảng; chỉ số độ phủ luôn được báo cùng một chỉ số chất lượng (tỷ lệ dòng bị bác khi kiểm mẫu).
 
 ## Lineage và chất lượng dữ liệu
 
