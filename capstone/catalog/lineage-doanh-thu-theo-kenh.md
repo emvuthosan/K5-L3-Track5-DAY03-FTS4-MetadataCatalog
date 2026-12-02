@@ -6,10 +6,23 @@ Mọi tên trong sơ đồ phải có một dòng trong catalog (`README.md`).
 
 ```mermaid
 flowchart LR
+  su_kien_ung_dung --> chuyen_di
+  chuyen_di --> stg_chuyen_di
+  thanh_toan --> stg_thanh_toan
+  stg_chuyen_di --> doanh_thu_theo_kenh
+  stg_thanh_toan --> doanh_thu_theo_kenh
+  doanh_thu_theo_kenh --> dashboard_doanh_thu
+  dashboard_doanh_thu --> phan_bo_ngan_sach
 ```
 
 | Bước | Bộ dữ liệu | Phép biến đổi | Có thể làm đổi con số? | Đổi thì ai phải được báo |
 | --- | --- | --- | --- | --- |
+| 1 | `chuyen_di` | Ghi nhận chuyến đã đặt/kết thúc từ nhật ký sự kiện ứng dụng | Không | Không cần báo |
+| 2 | `stg_chuyen_di` | Lọc chỉ giữ chuyến đã kết thúc | Không | Không cần báo |
+| 3 | `stg_thanh_toan` | Lọc chỉ giữ thanh toán thành công, giữ nguyên cột `don_vi` từ bảng gốc | Có | Trưởng Data Engineering |
+| 4 | `doanh_thu_theo_kenh` | Cộng `so_tien` theo ngày và kênh; **không đổi đơn vị** khi `don_vi = nghin_VND`, nên cộng nhầm thành VND và làm doanh thu bị thiếu | **Có — đây là bước gây lỗi 18,9% ở kênh đối tác** | Trưởng Data Engineering, Steward dữ liệu doanh thu |
+| 5 | `dashboard_doanh_thu` | Tổng theo tuần và tính % so với tuần trước | Không, chỉ hiển thị lại số đã sai từ bước trước | Không cần báo |
+| 6 | `phan_bo_ngan_sach` | Chia % ngân sách Marketing tuần tới theo doanh thu tuần hiện tại | Có, vì kế thừa số sai | Trưởng Marketing, Trưởng khối Tài chính |
 
 ## Phân tích tác động
 
