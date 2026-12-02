@@ -35,8 +35,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @VuCaCa
 
-- **Phần tôi đã đóng góp:**
-- **Điều tôi học được:**
+- **Phần tôi đã đóng góp:** Viết 12 thuật ngữ trong `capstone/thuat-ngu.md`, mỗi thuật ngữ có sự kiện, khoảng thời gian, hệ thống nguồn, steward và người duyệt, đối chiếu với dữ liệu thật (ba truy vấn cho đúng 5.083, 4.894 và 5.247). Điền mục Glossary & catalog trong `capstone/van-hanh/charter-v0.md`: chức danh sở hữu chương trình catalog, baseline độ phủ 11/11 đo ngày 2026-12-02, mục tiêu 90 ngày, luồng duyệt thuật ngữ và cách chặn việc làm đẹp chỉ số.
+- **Điều tôi học được:** Cùng một cụm "chuyến hoàn thành" mà ba khối đếm ra ba con số khác nhau vì mỗi khối chọn một sự kiện và một mốc thời gian khác nhau, nên phải tách thành ba thuật ngữ và để một chức danh duyệt. Khi đối chiếu với dữ liệu, tôi thấy 67 dòng thanh toán ghi `nghin_VND` làm kênh đối tác hiện giảm 18,9% trong tuần 23/11, trong khi quy đổi đúng là tăng 2,3%. Một định nghĩa thiếu đơn vị gây hậu quả thật. Một chỉ số như độ phủ catalog cũng có thể bị làm đẹp, nên cần kiểm mẫu độc lập.
 
 ### @LETHESHIYING
 
