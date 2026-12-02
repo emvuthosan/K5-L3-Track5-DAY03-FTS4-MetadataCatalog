@@ -40,8 +40,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @LETHESHIYING
 
-- **Phần tôi đã đóng góp:**
-- **Điều tôi học được:**
+- **Phần tôi đã đóng góp:** Tôi phụ trách catalog dữ liệu và hợp đồng dữ liệu chuyến đi của CaseCo. Tôi đã tổng hợp nguồn, mô tả, owner, steward, custodian, phân loại dữ liệu cá nhân và phần tử dữ liệu trọng yếu (CDE) cho 11 bộ dữ liệu; đồng thời tham gia rà soát các trường, ngưỡng chất lượng và quy tắc thông báo thay đổi của hợp đồng chuyến đi.
+- **Điều tôi học được:** Tôi đã học cách phân biệt bảng thuật ngữ nghiệp vụ (Glossary), danh mục dữ liệu (Catalog), dòng dữ liệu (Lineage), hợp đồng dữ liệu (Data Contract), phần tử dữ liệu trọng yếu (CDE), cũng như vai trò của owner, steward và custodian. Qua việc xem xét các trường và nguồn dữ liệu CaseCo, tôi đã thực hành đánh giá khả năng dữ liệu liên kết với cá nhân, xác định các trường quan trọng với nghiệp vụ và phân loại, phân tích dữ liệu theo mục đích sử dụng.
 
 ### @emvuthosan
 
