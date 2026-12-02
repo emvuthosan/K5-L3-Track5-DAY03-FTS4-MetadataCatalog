@@ -10,7 +10,7 @@
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Mảng trong lab | Phần việc phụ trách |
 |---:|---|---|---|---|---|
 | 1 | @VuCaCa | | | Nghiệp vụ | Role A: Viết thuật ngữ nghiệp vụ (`capstone/thuat-ngu.md`) và quy tắc Glossary trong charter (`capstone/van-hanh/charter-v0.md`) |
-| 2 | @LETHESHIYING | | | Nghiệp vụ | Role B: Điền catalog dữ liệu (`capstone/catalog/README.md`) và hợp đồng dữ liệu chuyến đi (`capstone/catalog/hop-dong-chuyen-di.md`) |
+| 2 | @LETHESHIYING | LÊ THẾ ANH | 2A202603983 | Nghiệp vụ | Role B: Điền catalog dữ liệu (`capstone/catalog/README.md`) và hợp đồng dữ liệu chuyến đi (`capstone/catalog/hop-dong-chuyen-di.md`) |
 | 3 | @emvuthosan | Đào Trường Vũ | 2A202603721 | Kỹ thuật | Role C: Chạy pipeline, truy vết lỗi đơn vị dữ liệu, trả lời 4 câu hỏi kỹ thuật và vẽ lineage doanh thu theo kênh (`capstone/catalog/lineage-doanh-thu-theo-kenh.md`) |
 | 4 | @kienHD03 | | | Quan sát viên & tích hợp | Role D: Sinh lineage tự động (`capstone/catalog/lineage-tu-dong.md`), điền phân công & `TEAM.md`, chấm chéo 5 tiêu chí theo RUBRIC, kiểm tra `labkit` và tích hợp nộp bài |
 
